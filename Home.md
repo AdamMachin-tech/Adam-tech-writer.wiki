@@ -19,3 +19,5 @@ Here is my text.
 ##### Heading 5
 
 Welcome to the Adam-tech-writer wiki!
+
+[Adam.machin89@gmail.com](mailto:Adam.machin89@gmail.com)
