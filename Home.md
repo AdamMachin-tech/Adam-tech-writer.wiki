@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Journal](#Journal)
+2. [This page](#This-page)
+
 # Heading 1
 Here is my text.
 
@@ -5,7 +9,7 @@ Here is my text.
 --- | --- | ---
 | eat | sleep | repeat |
 
-## Heading 2
+## Journal
 
 | **Information** | **Description** |
 --- | --- 
@@ -18,7 +22,7 @@ Here is my text.
 
 #### Heading 4
 
-##### Heading 5
+##### This page
 
 Welcome to the Adam-tech-writer wiki!
 
