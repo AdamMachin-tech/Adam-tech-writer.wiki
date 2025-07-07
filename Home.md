@@ -1,1 +1,21 @@
+# Heading 1
+Here is my text.
+
+| **col1** | **col2** | **col3** |
+--- | --- | ---
+| eat | sleep | repeat |
+
+## Heading 2
+
+| **Information** | **Description** |
+--- | --- 
+| Journal | Write down a stream of consciousness from the morning into a notebook or journal |
+| Brainstorm | Gather multiple ideas on a chosen theme, and write them down together on a page |
+
+### Heading 3
+
+#### Heading 4
+
+##### Heading 5
+
 Welcome to the Adam-tech-writer wiki!
