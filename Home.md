@@ -12,6 +12,8 @@ Here is my text.
 | Journal | Write down a stream of consciousness from the morning into a notebook or journal |
 | Brainstorm | Gather multiple ideas on a chosen theme, and write them down together on a page |
 
+![Sunset](20250705_173504.jpg)
+
 ### Heading 3
 
 #### Heading 4
